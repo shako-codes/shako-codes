@@ -1,5 +1,3 @@
-# FitHub
-
 👋 Hi! I'm **Shalva Khukhashvili**, a Computer Science and Artificial Intelligence student at Caucasus University.
 
 ## 🙋 About Me
