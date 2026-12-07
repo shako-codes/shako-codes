@@ -1,30 +1,23 @@
-👋 Hi! I'm **Shalva Khukhashvili**, a Computer Science and Artificial Intelligence student at Caucasus University.
+# Hi, I'm Shalva Khukhashvili
 
-## 🙋 About Me
-I'm interested in software development, artificial intelligence, and building practical applications. I enjoy learning new technologies and turning ideas into functional projects.
+Computer Science & Artificial Intelligence student at **Caucasus University**.
 
-## 🚀 What I'm Currently Working On
-- 💪 Developing **SiddurGE**, a Georgian prayer application.
-- 💻 Improving my programming and software development skills.
-- 🤖 Exploring web development and artificial intelligence.
+## About Me
+Interested in software development, AI, and building practical applications.
 
-## 🛠️ Tools & Technologies
+## Currently Working On
+- Developing **SiddurGE**, a Georgian prayer application.
+- Improving my programming skills.
+- Exploring AI and web development.
+
+## Technologies
 - **Languages:** Python, JavaScript, SQL
-- **Development:** Visual Studio Code, Git, GitHub
-- **Creative Tools:** Adobe Photoshop, Adobe Illustrator, Final Cut Pro
 - **Web:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+- **Design:** Photoshop, Illustrator, Final Cut Pro
 
-## 🎯 Fun Facts
-- ♟️ I enjoy playing chess.
-- 💡 I have been coordinator since 2022.
-- 🎨 I enjoy graphic design and creative work.
-- 📞 I don't take calls on Saturdays.
-- 📸 I'm a Photographer
+## Interests
+Chess, photography, and graphic design.
 
-## 📫 Contact
-- **GitHub:** [@shako-codes](https://github.com/shako-codes)
+## Contact
 - **Website:** [shako.ge](https://shako.ge)
-
----
-
-⭐ Thanks for visiting my repository!
