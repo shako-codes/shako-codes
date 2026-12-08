@@ -2,9 +2,6 @@
 
 Computer Science & Artificial Intelligence student at **Caucasus University**.
 
-## About Me
-Interested in software development, AI, and building practical applications.
-
 ## Currently Working On
 - Developing **SiddurGE**, a Georgian prayer application.
 - Improving my programming skills.
