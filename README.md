@@ -17,4 +17,4 @@ Computer Science & Artificial Intelligence student at **Caucasus University**.
 Chess, photography, and graphic design.
 
 ## Contact
-- **Website:** [shako.ge](https://shako.ge)
+- **Website:** [shako.ge](https://shako.ge/#contact)
