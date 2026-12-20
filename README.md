@@ -1,4 +1,4 @@
-```html
+
 <!-- ==================== HEADER ==================== -->
 
 <p align="center">
@@ -103,4 +103,4 @@
 <p align="center">
   <sub>Designed with precision. Built with curiosity.</sub>
 </p>
-```
+
