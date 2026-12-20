@@ -31,4 +31,4 @@
   <a href="https://github.com/shako-codes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=shako-codes&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=shako-codes&amp;skin=blueprint-cad&amp;mode=light" alt="shako-codes's contribution space shooter" width="100%"></picture></a>
 </p>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shako-codes">GitSkins</a></sub>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
