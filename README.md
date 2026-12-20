@@ -63,16 +63,6 @@
   <img src="https://img.shields.io/badge/Git-111111?style=flat-square&amp;logo=git&amp;logoColor=00BFFF">
   <img src="https://img.shields.io/badge/OpenCV-111111?style=flat-square&amp;logo=opencv&amp;logoColor=00BFFF">
 </p>
-<!-- PROJECTS:START -->
-
-<p align="center">
-  <a href="https://github.com/shako-codes">
-    <img src="https://img.shields.io/badge/RECENT_PROJECTS-00ff1e?style=flat-square&logo=github&logoColor=000000&labelColor=050805">
-  </a>
-</p>
-
-<!-- ==================== ACTIVITY ==================== -->
-
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shako-codes&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark">
