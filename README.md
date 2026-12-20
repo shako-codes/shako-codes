@@ -42,7 +42,7 @@
 <!-- ==================== ABOUT ==================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;duration=3000&amp;pause=1000&amp;color=00FF66&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Computer+Science+%26+AI+Student;Developer+%7C+Designer+%7C+Chess+Enthusiast;Building+ideas+into+reality." alt="Introduction">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;duration=3000&amp;pause=1000&amp;color=00BFFF&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Computer+Science+%26+AI+Student;Developer+%7C+Designer+%7C+Chess+Enthusiast;Building+ideas+into+reality." alt="Introduction">
 </p>
 
 <p align="center">
@@ -56,51 +56,19 @@
 <!-- ==================== TECHNOLOGIES ==================== -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&amp;logo=python&amp;logoColor=00ff66">
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&amp;logo=javascript&amp;logoColor=00ff66">
-  <img src="https://img.shields.io/badge/SQL-111111?style=flat-square&amp;logo=sqlite&amp;logoColor=00ff66">
-  <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&amp;logo=html5&amp;logoColor=00ff66">
-  <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&amp;logo=css3&amp;logoColor=00ff66">
-  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&amp;logo=git&amp;logoColor=00ff66">
-  <img src="https://img.shields.io/badge/OpenCV-111111?style=flat-square&amp;logo=opencv&amp;logoColor=00ff66">
+  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&amp;logo=python&amp;logoColor=00BFFF">
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&amp;logo=javascript&amp;logoColor=00BFFF">
+  <img src="https://img.shields.io/badge/SQL-111111?style=flat-square&amp;logo=sqlite&amp;logoColor=00BFFF">
+  <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&amp;logo=html5&amp;logoColor=00BFFF">
+  <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&amp;logo=css3&amp;logoColor=00BFFF">
+  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&amp;logo=git&amp;logoColor=00BFFF">
+  <img src="https://img.shields.io/badge/OpenCV-111111?style=flat-square&amp;logo=opencv&amp;logoColor=00BFFF">
 </p>
-
-<!-- ==================== SELECTED WORK ==================== -->
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shako-codes&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark">
-    <img src="https://www.gitskins.com/api/section/skin-head?username=shako-codes&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" width="100%" alt="Selected Projects">
-  </picture>
-</p>
+<!-- PROJECTS:START -->
 
 <p align="center">
-  <a href="https://github.com/shako-codes/Chessi">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=0&amp;r=Chessi&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=0&amp;r=Chessi&amp;mode=light" width="49%" alt="Chessi">
-    </picture>
-  </a>
-  <a href="https://github.com/shako-codes/Poster-Generator">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=1&amp;r=Poster-Generator&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=1&amp;r=Poster-Generator&amp;mode=light" width="49%" alt="Poster Generator">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/shako-codes/aw-presentation-01">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=2&amp;r=aw-presentation-01&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=2&amp;r=aw-presentation-01&amp;mode=light" width="49%" alt="Academic Writing Presentation">
-    </picture>
-  </a>
-  <a href="https://github.com/shako-codes/snake-game">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=3&amp;r=snake-game&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=3&amp;r=snake-game&amp;mode=light" width="49%" alt="Snake Game">
-    </picture>
+  <a href="https://github.com/shako-codes">
+    <img src="https://img.shields.io/badge/RECENT_PROJECTS-00ff1e?style=flat-square&logo=github&logoColor=000000&labelColor=050805">
   </a>
 </p>
 
