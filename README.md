@@ -1,147 +1,34 @@
-```html
-<div align="center">
+<p>
+  <a href="https://shako.ge">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=shako-codes&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304907322%3Fu%3D1ace8f7290cb0feecdfe7e59076330788c9cac26%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=shako-codes&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F304907322%3Fu%3D1ace8f7290cb0feecdfe7e59076330788c9cac26%26v%3D4&amp;mode=light" alt="shako-codes — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:050505,100:003b19&text=SHAKO&fontColor=00ff66&fontSize=65&fontAlignY=50&desc=developer%20%7C%20designer%20%7C%20problem%20solver&descSize=14&descAlignY=75&animation=fadeIn" width="100%"/>
+<p>
+  <a href="https://shako.ge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="shako.ge" height="32"></picture></a>
+  <a href="https://github.com/shako-codes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@shako-codes" height="32"></picture></a>
+  <a href="https://github.com/shako-codes/Chessi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=Chessi&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=Chessi&amp;mode=light" alt="Chessi" height="32"></picture></a>
+  <a href="https://github.com/shako-codes?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-```bash
-$ whoami
-shalva-khukhashvili
-```
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shako-codes&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shako-codes&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-**Computer Science & Artificial Intelligence Student**
+<p>
+  <a href="https://github.com/shako-codes/Chessi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=0&amp;r=Chessi&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=0&amp;r=Chessi&amp;mode=light" alt="Chessi" width="49%"></picture></a>&nbsp;<a href="https://github.com/shako-codes/Poster-Generator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=1&amp;r=Poster-Generator&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=1&amp;r=Poster-Generator&amp;mode=light" alt="Poster-Generator" width="49%"></picture></a>
+</p>
 
-Caucasus University · Tbilisi, Georgia
+<p>
+  <a href="https://github.com/shako-codes/aw-presentation-01"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=2&amp;r=aw-presentation-01&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=2&amp;r=aw-presentation-01&amp;mode=light" alt="aw-presentation-01" width="49%"></picture></a>&nbsp;<a href="https://github.com/shako-codes/snake-game"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=3&amp;r=snake-game&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shako-codes&amp;skin=blueprint-cad&amp;i=3&amp;r=snake-game&amp;mode=light" alt="snake-game" width="49%"></picture></a>
+</p>
 
-[Website](https://shako.ge) · [GitHub](https://github.com/shako-codes) · [LinkedIn](https://www.linkedin.com/in/gm-shakh/)
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shako-codes&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shako-codes&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-</div>
+<p>
+  <a href="https://github.com/shako-codes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=shako-codes&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=shako-codes&amp;skin=blueprint-cad&amp;mode=light" alt="shako-codes's contribution space shooter" width="100%"></picture></a>
+</p>
 
----
-
-### `01` / ABOUT ME
-
-```python
-class Shalva:
-    def __init__(self):
-        self.name = "Shalva Khukhashvili"
-        self.username = "shako-codes"
-        self.role = "CS & AI Student"
-        self.university = "Caucasus University"
-        self.location = "Tbilisi, Georgia"
-
-        self.interests = [
-            "Software Development",
-            "Artificial Intelligence",
-            "Chess",
-            "Graphic Design",
-            "Photography"
-        ]
-
-    def current_focus(self):
-        return [
-            "Building software projects",
-            "Exploring AI and computer vision",
-            "Improving programming skills",
-            "Developing SiddurGE"
-        ]
-```
-
-I enjoy building things, experimenting with technology, and combining programming with creativity.
-
-Currently studying Computer Science & Artificial Intelligence at Caucasus University.
-
----
-
-### `02` / TECH STACK
-
-**Languages**
-  
-![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=00ff66)
-![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=00ff66)
-![SQL](https://img.shields.io/badge/SQL-0a0a0a?style=flat-square&logo=sqlite&logoColor=00ff66)
-
-**Web Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-0a0a0a?style=flat-square&logo=html5&logoColor=00ff66)
-![CSS3](https://img.shields.io/badge/CSS3-0a0a0a?style=flat-square&logo=css3&logoColor=00ff66)
-
-**Tools & Development**
-
-![Git](https://img.shields.io/badge/Git-0a0a0a?style=flat-square&logo=git&logoColor=00ff66)
-![GitHub](https://img.shields.io/badge/GitHub-0a0a0a?style=flat-square&logo=github&logoColor=00ff66)
-![VS Code](https://img.shields.io/badge/VS_Code-0a0a0a?style=flat-square&logo=visualstudiocode&logoColor=00ff66)
-![OpenCV](https://img.shields.io/badge/OpenCV-0a0a0a?style=flat-square&logo=opencv&logoColor=00ff66)
-
-**Design & Creative Tools**
-
-![Photoshop](https://img.shields.io/badge/Photoshop-0a0a0a?style=flat-square&logo=adobephotoshop&logoColor=00ff66)
-![Illustrator](https://img.shields.io/badge/Illustrator-0a0a0a?style=flat-square&logo=adobeillustrator&logoColor=00ff66)
-![Final Cut Pro](https://img.shields.io/badge/Final_Cut_Pro-0a0a0a?style=flat-square&logo=apple&logoColor=00ff66)
-
----
-
-### `03` / SELECTED PROJECTS
-
-| Project | Description | Technologies |
-|:--|:--|:--|
-| [Chessi](https://github.com/shako-codes/Chessi) | Experimental chess variant | JavaScript |
-| [Poster Generator](https://github.com/shako-codes/Poster-Generator) | Automated poster generation | Node.js |
-| [AI Face Recognition](https://github.com/shako-codes) | Face detection and recognition project | Python, OpenCV |
-| [SiddurGE](https://shako.ge) | Georgian prayer application | In development |
-| [Snake Game](https://github.com/shako-codes/snake-game) | Classic snake game | JavaScript |
-
----
-
-### `04` / GITHUB ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shako-codes&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=00ff66&icon_color=00ff66&text_color=cccccc&include_all_commits=true" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shako-codes&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=00ff66&text_color=cccccc" width="49%"/>
-
-<img src="https://streak-stats.demolab.com?user=shako-codes&hide_border=true&background=0A0A0A&ring=00FF66&fire=00FF66&currStreakLabel=00FF66&sideLabels=CCCCCC&dates=777777&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%"/>
-
-</div>
-
----
-
-### `05` / BEYOND CODE
-
-```text
-+--------------------------------------+
-|                                      |
-|  CHESS          Competitive player  |
-|  DESIGN         Visual communication|
-|  PHOTOGRAPHY    Capturing moments    |
-|  TECHNOLOGY     Always experimenting |
-|                                      |
-+--------------------------------------+
-```
-
----
-
-### `06` / FIND ME
-
-```bash
-$ open shako.ge
-```
-
-- Website: https://shako.ge
-- GitHub: https://github.com/shako-codes
-- LinkedIn: https://www.linkedin.com/in/gm-shakh/
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=00ff66" width="100%"/>
-
-```bash
-$ echo "Thanks for visiting."
-```
-
-**BUILD. CREATE. EXPERIMENT.**
-
-<sub>© Shalva Khukhashvili · 2026</sub>
-
-</div>
-```
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
