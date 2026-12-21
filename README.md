@@ -24,19 +24,6 @@
       <img src="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" height="32" alt="GitHub">
     </picture>
   </a>
-  <a href="https://github.com/shako-codes/Chessi">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=Chessi&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=Chessi&amp;mode=light" height="32" alt="Chessi">
-    </picture>
-  </a>
-  <a href="https://github.com/shako-codes?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-link?username=shako-codes&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" height="32" alt="Repositories">
-    </picture>
-  </a>
-</p>
 
 <!-- ==================== ABOUT ==================== -->
 
